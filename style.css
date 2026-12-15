@@ -1,0 +1,26 @@
+ body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 40px;
+      background: #f3edff;
+    }
+
+    spellArea {
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      transition: background-color 0.5s
+      ease;
+    }
+
+    button {
+      padding: 10px 18px;
+      margin: 6px;
+      cursor: pointer;
+    }
+
+    ul {
+      display: inline-block;
+      text-align: left;
+    }
+
